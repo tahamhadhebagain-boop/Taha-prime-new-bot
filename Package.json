@@ -1,0 +1,12 @@
+===== package.json =====
+{
+  "name": "taha-messenger-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ws3-fca": "3.5.2"
+  }
